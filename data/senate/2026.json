@@ -139,6 +139,36 @@
     "comment" : null
   } ]
 }, {
+  "uuid" : "06b7b716-bdc0-4c47-a4aa-96624e1e702c",
+  "firstName" : "John",
+  "lastName" : "Boozman",
+  "office" : "Boozman, John (Senator)",
+  "filedDate" : "2026-11-17",
+  "amendment" : false,
+  "paper" : false,
+  "url" : "/search/view/ptr/06b7b716-bdc0-4c47-a4aa-96624e1e702c/",
+  "rows" : [ {
+    "rowNo" : 2,
+    "transactionDate" : "10/21/2026",
+    "owner" : "Joint",
+    "ticker" : "HYBB",
+    "assetName" : "iShares BB Rated Corporate Bond ETF",
+    "assetType" : "Stock",
+    "type" : "Purchase",
+    "amount" : "$1,001 - $15,000",
+    "comment" : null
+  }, {
+    "rowNo" : 1,
+    "transactionDate" : "10/21/2026",
+    "owner" : "Joint",
+    "ticker" : "MBB",
+    "assetName" : "iShares MBS ETF",
+    "assetType" : "Stock",
+    "type" : "Purchase",
+    "amount" : "$1,001 - $15,000",
+    "comment" : null
+  } ]
+}, {
   "uuid" : "0a93a20c-2a0f-4979-80ca-cc2f61297527",
   "firstName" : "James Conley",
   "lastName" : "Justice, II",
@@ -156,6 +186,36 @@
     "assetType" : "Non-Public Stock",
     "type" : "Sale (Partial)",
     "amount" : "Over $50,000,000",
+    "comment" : null
+  } ]
+}, {
+  "uuid" : "21941188-c04d-4713-8e6f-d954918e93fd",
+  "firstName" : "John",
+  "lastName" : "Boozman",
+  "office" : "Boozman, John (Senator)",
+  "filedDate" : "2026-11-17",
+  "amendment" : false,
+  "paper" : false,
+  "url" : "/search/view/ptr/21941188-c04d-4713-8e6f-d954918e93fd/",
+  "rows" : [ {
+    "rowNo" : 2,
+    "transactionDate" : "10/21/2026",
+    "owner" : "Joint",
+    "ticker" : "CMBS",
+    "assetName" : "iShares CMBS ETF",
+    "assetType" : "Stock",
+    "type" : "Sale (Partial)",
+    "amount" : "$1,001 - $15,000",
+    "comment" : null
+  }, {
+    "rowNo" : 1,
+    "transactionDate" : "10/21/2026",
+    "owner" : "Joint",
+    "ticker" : "TLH",
+    "assetName" : "iShares 10-20 Year Treasury Bond ETF",
+    "assetType" : "Stock",
+    "type" : "Sale (Partial)",
+    "amount" : "$1,001 - $15,000",
     "comment" : null
   } ]
 }, {
@@ -566,6 +626,246 @@
     "assetType" : "Stock",
     "type" : "Sale (Partial)",
     "amount" : "$1,001 - $15,000",
+    "comment" : null
+  } ]
+}, {
+  "uuid" : "8f97b859-75e2-4739-8392-d375744aea97",
+  "firstName" : "Alan",
+  "lastName" : "Armstrong",
+  "office" : "Armstrong, Alan (Senator)",
+  "filedDate" : "2026-11-20",
+  "amendment" : false,
+  "paper" : false,
+  "url" : "/search/view/ptr/8f97b859-75e2-4739-8392-d375744aea97/",
+  "rows" : [ {
+    "rowNo" : 23,
+    "transactionDate" : "10/30/2026",
+    "owner" : "Joint",
+    "ticker" : null,
+    "assetName" : "Alabama Toll Rd Brdg & Tunl Auth Revenue Bond Rate/Coupon: 5.0% Matures: 2032-10-01",
+    "assetType" : "Municipal Security",
+    "type" : "Purchase",
+    "amount" : "$1,001 - $15,000",
+    "comment" : null
+  }, {
+    "rowNo" : 22,
+    "transactionDate" : "10/29/2026",
+    "owner" : "Joint",
+    "ticker" : null,
+    "assetName" : "Illinois St General Obligation Bond Rate/Coupon: 5.0% Matures: 2029-05-01",
+    "assetType" : "Municipal Security",
+    "type" : "Purchase",
+    "amount" : "$1,001 - $15,000",
+    "comment" : null
+  }, {
+    "rowNo" : 21,
+    "transactionDate" : "10/28/2026",
+    "owner" : "Joint",
+    "ticker" : null,
+    "assetName" : "Illinois St General Obligation Bond Rate/Coupon: 5.0% Matures: 2031-02-01",
+    "assetType" : "Municipal Security",
+    "type" : "Purchase",
+    "amount" : "$1,001 - $15,000",
+    "comment" : null
+  }, {
+    "rowNo" : 20,
+    "transactionDate" : "10/26/2026",
+    "owner" : "Joint",
+    "ticker" : null,
+    "assetName" : "Indiana St Fin Auth Revenue Bond Rate/Coupon: 5.0% Matures: 2035-11-15",
+    "assetType" : "Municipal Security",
+    "type" : "Purchase",
+    "amount" : "$250,001 - $500,000",
+    "comment" : null
+  }, {
+    "rowNo" : 19,
+    "transactionDate" : "10/22/2026",
+    "owner" : "Joint",
+    "ticker" : null,
+    "assetName" : "Idaho St Tax Revenue Bond Rate/Coupon: 4.0% Matures: 2027-06-30",
+    "assetType" : "Municipal Security",
+    "type" : "Purchase",
+    "amount" : "$500,001 - $1,000,000",
+    "comment" : null
+  }, {
+    "rowNo" : 18,
+    "transactionDate" : "10/21/2026",
+    "owner" : "Joint",
+    "ticker" : null,
+    "assetName" : "Barbers Hill TX Independent Sch Revenue Bond Rate/Coupon: 5.0% Matures: 2027-02-15",
+    "assetType" : "Municipal Security",
+    "type" : "Purchase",
+    "amount" : "$100,001 - $250,000",
+    "comment" : null
+  }, {
+    "rowNo" : 17,
+    "transactionDate" : "10/16/2026",
+    "owner" : "Joint",
+    "ticker" : null,
+    "assetName" : "Texas Transn Commn General Obligation Mobility Bond Rate/Coupon: 5.0% Matures: 2039-10-01",
+    "assetType" : "Municipal Security",
+    "type" : "Purchase",
+    "amount" : "$500,001 - $1,000,000",
+    "comment" : null
+  }, {
+    "rowNo" : 16,
+    "transactionDate" : "10/15/2026",
+    "owner" : "Joint",
+    "ticker" : null,
+    "assetName" : "New Jersey Economic Dev Auth Revenue Bond Rate/Coupon: 5.0% Matures: 2032-06-15",
+    "assetType" : "Municipal Security",
+    "type" : "Purchase",
+    "amount" : "$250,001 - $500,000",
+    "comment" : null
+  }, {
+    "rowNo" : 15,
+    "transactionDate" : "10/14/2026",
+    "owner" : "Joint",
+    "ticker" : null,
+    "assetName" : "Harris Cnty Tex Cultural Ed Facs Revenue Bond Rate/Coupon: 5.0% Matures: 2033-12-01",
+    "assetType" : "Municipal Security",
+    "type" : "Purchase",
+    "amount" : "$250,001 - $500,000",
+    "comment" : null
+  }, {
+    "rowNo" : 14,
+    "transactionDate" : "10/14/2026",
+    "owner" : "Joint",
+    "ticker" : null,
+    "assetName" : "Texas Wtr Dev Brd Revenue Bond Rate/Coupon: 5.0% Matures: 2033-10-15",
+    "assetType" : "Municipal Security",
+    "type" : "Purchase",
+    "amount" : "$250,001 - $500,000",
+    "comment" : null
+  }, {
+    "rowNo" : 13,
+    "transactionDate" : "10/14/2026",
+    "owner" : "Joint",
+    "ticker" : null,
+    "assetName" : "Colorado Health Facs Auth Revenue Bond Rate/Coupon: 5.0% Matures: 2029-11-15",
+    "assetType" : "Municipal Security",
+    "type" : "Purchase",
+    "amount" : "$500,001 - $1,000,000",
+    "comment" : null
+  }, {
+    "rowNo" : 12,
+    "transactionDate" : "10/13/2026",
+    "owner" : "Joint",
+    "ticker" : null,
+    "assetName" : "Illinois St General Obligation Bond Rate/Coupon: 5.0% Matures: 2029-03-01",
+    "assetType" : "Municipal Security",
+    "type" : "Purchase",
+    "amount" : "$250,001 - $500,000",
+    "comment" : null
+  }, {
+    "rowNo" : 11,
+    "transactionDate" : "10/08/2026",
+    "owner" : "Joint",
+    "ticker" : null,
+    "assetName" : "Ohio St Wtr Dev Auth Revenue Bond Rate/Coupon: 5.0% Matures: 2040-12-01",
+    "assetType" : "Municipal Security",
+    "type" : "Purchase",
+    "amount" : "$500,001 - $1,000,000",
+    "comment" : null
+  }, {
+    "rowNo" : 10,
+    "transactionDate" : "10/07/2026",
+    "owner" : "Joint",
+    "ticker" : null,
+    "assetName" : "Connecticut St General Obligation Bond Rate/Coupon: 5.0% Matures: 2038-01-15",
+    "assetType" : "Municipal Security",
+    "type" : "Purchase",
+    "amount" : "$100,001 - $250,000",
+    "comment" : null
+  }, {
+    "rowNo" : 9,
+    "transactionDate" : "10/07/2026",
+    "owner" : "Joint",
+    "ticker" : null,
+    "assetName" : "Connecticut St General Obligation Bond Rate/Coupon: 5.25% Matures: 2039-10-15",
+    "assetType" : "Municipal Security",
+    "type" : "Purchase",
+    "amount" : "$250,001 - $500,000",
+    "comment" : null
+  }, {
+    "rowNo" : 8,
+    "transactionDate" : "10/07/2026",
+    "owner" : "Joint",
+    "ticker" : null,
+    "assetName" : "New Jersey St Transntr Fd Auth Revenue Bond Rate/Coupon: 5.0% Matures: 2041-06-15",
+    "assetType" : "Municipal Security",
+    "type" : "Purchase",
+    "amount" : "$250,001 - $500,000",
+    "comment" : null
+  }, {
+    "rowNo" : 7,
+    "transactionDate" : "10/07/2026",
+    "owner" : "Joint",
+    "ticker" : null,
+    "assetName" : "Philadelphia PA General Obligation Bond Rate/Coupon: 5.0% Matures: 2027-10-01",
+    "assetType" : "Municipal Security",
+    "type" : "Purchase",
+    "amount" : "$100,001 - $250,000",
+    "comment" : null
+  }, {
+    "rowNo" : 6,
+    "transactionDate" : "10/07/2026",
+    "owner" : "Joint",
+    "ticker" : null,
+    "assetName" : "Philadelphia PA General Obligation Bond Rate/Coupon: 5.0% Matures: 2036-10-01",
+    "assetType" : "Municipal Security",
+    "type" : "Purchase",
+    "amount" : "$500,001 - $1,000,000",
+    "comment" : null
+  }, {
+    "rowNo" : 5,
+    "transactionDate" : "10/06/2026",
+    "owner" : "Joint",
+    "ticker" : null,
+    "assetName" : "WBD",
+    "assetType" : "Stock",
+    "type" : "Sale (Full)",
+    "amount" : "$1,001 - $15,000",
+    "comment" : "Non-discretionary transaction to Filer as part of Paramount acquisition of WBD"
+  }, {
+    "rowNo" : 4,
+    "transactionDate" : "10/06/2026",
+    "owner" : "Joint",
+    "ticker" : null,
+    "assetName" : "Missouri St Hwys & Trans Commn St Rd Revenue Bond Rate/Coupon: 5.0% Matures: 2030-05-01",
+    "assetType" : "Municipal Security",
+    "type" : "Purchase",
+    "amount" : "$100,001 - $250,000",
+    "comment" : null
+  }, {
+    "rowNo" : 3,
+    "transactionDate" : "10/06/2026",
+    "owner" : "Joint",
+    "ticker" : null,
+    "assetName" : "North Tex Twy Auth Revenue Bond Rate/Coupon: 5.0% Matures: 2031-01-01",
+    "assetType" : "Municipal Security",
+    "type" : "Purchase",
+    "amount" : "$100,001 - $250,000",
+    "comment" : null
+  }, {
+    "rowNo" : 2,
+    "transactionDate" : "10/06/2026",
+    "owner" : "Joint",
+    "ticker" : null,
+    "assetName" : "Huntsville Ala Health Care Auth Revenue Bond Rate/Coupon: 5.0% Matures: 2035-06-01",
+    "assetType" : "Municipal Security",
+    "type" : "Purchase",
+    "amount" : "$250,001 - $500,000",
+    "comment" : null
+  }, {
+    "rowNo" : 1,
+    "transactionDate" : "10/06/2026",
+    "owner" : "Joint",
+    "ticker" : null,
+    "assetName" : "Grand Prairie Tex Indpt Sch Dist Revenue Bond Rate/Coupon: 5.0% Matures: 2031-02-15",
+    "assetType" : "Municipal Security",
+    "type" : "Purchase",
+    "amount" : "$500,001 - $1,000,000",
     "comment" : null
   } ]
 }, {
@@ -1466,6 +1766,26 @@
     "assetType" : "Stock",
     "type" : "Sale (Full)",
     "amount" : "$15,001 - $50,000",
+    "comment" : null
+  } ]
+}, {
+  "uuid" : "f0f7eba0-ca09-4b80-a97b-64b6dafb835e",
+  "firstName" : "Rafael E",
+  "lastName" : "Cruz",
+  "office" : "Cruz, Ted (Senator)",
+  "filedDate" : "2026-11-20",
+  "amendment" : false,
+  "paper" : false,
+  "url" : "/search/view/ptr/f0f7eba0-ca09-4b80-a97b-64b6dafb835e/",
+  "rows" : [ {
+    "rowNo" : 1,
+    "transactionDate" : "11/11/2026",
+    "owner" : "Spouse",
+    "ticker" : "GS",
+    "assetName" : "Goldman Sachs Group, Inc. (The) Common Stock",
+    "assetType" : "Stock",
+    "type" : "Sale (Partial)",
+    "amount" : "$250,001 - $500,000",
     "comment" : null
   } ]
 } ]
