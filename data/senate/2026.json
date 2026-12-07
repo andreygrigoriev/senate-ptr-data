@@ -259,6 +259,106 @@
     "comment" : null
   } ]
 }, {
+  "uuid" : "2c6aa6e3-1d8d-4ac5-a68a-f9b181eec9f1",
+  "firstName" : "David H",
+  "lastName" : "McCormick",
+  "office" : "McCormick, David H. (Senator)",
+  "filedDate" : "2026-12-02",
+  "amendment" : false,
+  "paper" : false,
+  "url" : "/search/view/ptr/2c6aa6e3-1d8d-4ac5-a68a-f9b181eec9f1/",
+  "rows" : [ {
+    "rowNo" : 9,
+    "transactionDate" : "11/16/2026",
+    "owner" : "Spouse",
+    "ticker" : null,
+    "assetName" : "PENNSYLVANIA ST GO Rate/Coupon: 5% Matures: 2031-09-01",
+    "assetType" : "Municipal Security",
+    "type" : "Purchase",
+    "amount" : "$100,001 - $250,000",
+    "comment" : null
+  }, {
+    "rowNo" : 8,
+    "transactionDate" : "11/10/2026",
+    "owner" : "Spouse",
+    "ticker" : null,
+    "assetName" : "GS Managed Structured Note Strategy S&P 500 Linked Note",
+    "assetType" : "Stock",
+    "type" : "Purchase",
+    "amount" : "$250,001 - $500,000",
+    "comment" : null
+  }, {
+    "rowNo" : 7,
+    "transactionDate" : "11/09/2026",
+    "owner" : "Spouse",
+    "ticker" : null,
+    "assetName" : "GS Managed Structured Note Strategy S&P 500 Linked Note",
+    "assetType" : "Stock",
+    "type" : "Purchase",
+    "amount" : "$100,001 - $250,000",
+    "comment" : null
+  }, {
+    "rowNo" : 6,
+    "transactionDate" : "11/05/2026",
+    "owner" : "Spouse",
+    "ticker" : null,
+    "assetName" : "GS Managed Structured Note Strategy S&P 500 Linked Note",
+    "assetType" : "Stock",
+    "type" : "Purchase",
+    "amount" : "$100,001 - $250,000",
+    "comment" : null
+  }, {
+    "rowNo" : 5,
+    "transactionDate" : "11/04/2026",
+    "owner" : "Spouse",
+    "ticker" : null,
+    "assetName" : "GS Managed Structured Note Strategy S&P 500 Linked Note",
+    "assetType" : "Stock",
+    "type" : "Purchase",
+    "amount" : "$250,001 - $500,000",
+    "comment" : null
+  }, {
+    "rowNo" : 4,
+    "transactionDate" : "11/02/2026",
+    "owner" : "Spouse",
+    "ticker" : null,
+    "assetName" : "SPRINGFIELD TWP SCH DIST PA GO Rate/Coupon: 5% Matures: 2030-11-15",
+    "assetType" : "Municipal Security",
+    "type" : "Sale (Full)",
+    "amount" : "$500,001 - $1,000,000",
+    "comment" : null
+  }, {
+    "rowNo" : 3,
+    "transactionDate" : "11/02/2026",
+    "owner" : "Spouse",
+    "ticker" : null,
+    "assetName" : "NORTHAMPTON CNTY PA GEN PURP A REV Rate/Coupon: 5% Matures: 2034-11-15",
+    "assetType" : "Municipal Security",
+    "type" : "Sale (Full)",
+    "amount" : "$250,001 - $500,000",
+    "comment" : null
+  }, {
+    "rowNo" : 2,
+    "transactionDate" : "11/02/2026",
+    "owner" : "Spouse",
+    "ticker" : null,
+    "assetName" : "CORPUS CHRISTI TEX UTIL SYS REV Rate/Coupon: 5% Matures: 2029-07-15",
+    "assetType" : "Municipal Security",
+    "type" : "Sale (Full)",
+    "amount" : "$250,001 - $500,000",
+    "comment" : null
+  }, {
+    "rowNo" : 1,
+    "transactionDate" : "11/02/2026",
+    "owner" : "Spouse",
+    "ticker" : null,
+    "assetName" : "ALVIN TEX INDPT SCH DIST GO Rate/Coupon: 5% Matures: 2035-02-15",
+    "assetType" : "Municipal Security",
+    "type" : "Sale (Full)",
+    "amount" : "$250,001 - $500,000",
+    "comment" : null
+  } ]
+}, {
   "uuid" : "3ab689df-21ae-44c5-85ac-1f5e4bc8464d",
   "firstName" : "David H",
   "lastName" : "McCormick",
@@ -509,6 +609,46 @@
     "comment" : null
   } ]
 }, {
+  "uuid" : "66d86a8b-53af-49e8-b99d-95da7b3bdbe6",
+  "firstName" : "Thomas H",
+  "lastName" : "Tuberville",
+  "office" : "Tuberville, Tommy (Senator)",
+  "filedDate" : "2026-12-07",
+  "amendment" : false,
+  "paper" : false,
+  "url" : "/search/view/ptr/66d86a8b-53af-49e8-b99d-95da7b3bdbe6/",
+  "rows" : [ {
+    "rowNo" : 3,
+    "transactionDate" : "11/30/2026",
+    "owner" : "Self",
+    "ticker" : null,
+    "assetName" : "AAPL - Apple Inc. - Common Stock",
+    "assetType" : "Stock",
+    "type" : "Sale (Partial)",
+    "amount" : "$50,001 - $100,000",
+    "comment" : null
+  }, {
+    "rowNo" : 2,
+    "transactionDate" : "11/30/2026",
+    "owner" : "Self",
+    "ticker" : null,
+    "assetName" : "GOOGL - Alphabet Inc. - Class A Common Stock",
+    "assetType" : "Stock",
+    "type" : "Sale (Partial)",
+    "amount" : "$15,001 - $50,000",
+    "comment" : null
+  }, {
+    "rowNo" : 1,
+    "transactionDate" : "11/30/2026",
+    "owner" : "Joint",
+    "ticker" : null,
+    "assetName" : "ORCL - Oracle Corporation Common Stock",
+    "assetType" : "Stock",
+    "type" : "Sale (Partial)",
+    "amount" : "$1,001 - $15,000",
+    "comment" : null
+  } ]
+}, {
   "uuid" : "6aa5ccb2-ff27-491a-9314-778b9ab37964",
   "firstName" : "Alan",
   "lastName" : "Armstrong",
@@ -587,6 +727,36 @@
     "type" : "Sale (Partial)",
     "amount" : "$15,001 - $50,000",
     "comment" : null
+  } ]
+}, {
+  "uuid" : "79f071aa-f042-4d52-b525-8ebc5808d09c",
+  "firstName" : "Timothy P",
+  "lastName" : "Sheehy",
+  "office" : "Sheehy, Tim (Senator)",
+  "filedDate" : "2026-12-04",
+  "amendment" : false,
+  "paper" : false,
+  "url" : "/search/view/ptr/79f071aa-f042-4d52-b525-8ebc5808d09c/",
+  "rows" : [ {
+    "rowNo" : 2,
+    "transactionDate" : "06/30/2026",
+    "owner" : "Self",
+    "ticker" : null,
+    "assetName" : "ElementCompany LLC – WCAS XIV Co-Investors LLC – Select Medical Company: Select Medical (Mechanicsburg, PA) Description: Healthcare Facilities",
+    "assetType" : "Non-Public Stock",
+    "type" : "Purchase",
+    "amount" : "$1,001 - $15,000",
+    "comment" : "Asset of, and investment made at the direction of, WCAS XIV Co-Investors LLC subsidiary. It is unclear whether filer’s indirect interest through multiple layers of ownership requires reporting the transaction. Filer is reporting in the interest of public disclosure."
+  }, {
+    "rowNo" : 1,
+    "transactionDate" : "10/20/2026",
+    "owner" : "Self",
+    "ticker" : null,
+    "assetName" : "ElementCompany LLC – WCAS XIV Co-Investors LLC – Primary Care Parent II, LLC Company: Primary Care Parent II, LLC (Louisville, KY) Description: Joint Venture Healthcare Provider",
+    "assetType" : "Non-Public Stock",
+    "type" : "Sale (Full)",
+    "amount" : "$1,001 - $15,000",
+    "comment" : "Asset of, and investment made at the direction of, WCAS XIV Co-Investors LLC subsidiary. It is unclear whether filer’s indirect interest through multiple layers of ownership requires reporting the transaction. Filer is reporting in the interest of public disclosure."
   } ]
 }, {
   "uuid" : "7dfdae57-9401-4bf1-9059-85d1e5ee4a84",
